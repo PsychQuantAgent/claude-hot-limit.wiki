@@ -1,0 +1,1 @@
+claude-hot-limit — 防 fan-out 暴衝撞上 Anthropic acceleration-limit / short-burst 節流（429/529）的 Claude Code plugin。完整變更記錄見 Changelog 頁（由 changelog/ 目錄自動同步）。
